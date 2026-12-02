@@ -1,0 +1,14 @@
+name: Selim
+
+role:
+  - software developer
+
+languages:
+  - Turkish
+
+ai_stack:
+  - Ollama
+  - gemma4:12b
+
+goals:
+  - personal ai system

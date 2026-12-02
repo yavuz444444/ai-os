@@ -1,0 +1,1 @@
+Bu dosya Cline Filesystem MCP tarafından oluşturuldu.
